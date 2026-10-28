@@ -24,12 +24,12 @@ function initLoader() {
 
     tl.to(loaderText, {
         opacity: 1,
-        duration: 0.6,
+        duration: 0.3,
         ease: 'power2.out'
     })
     .to(loaderLine, {
         width: '100%',
-        duration: 1.5,
+        duration: 0.6,
         ease: 'power2.inOut'
     })
     .set(loaderLine, {
@@ -38,12 +38,12 @@ function initLoader() {
     .to([loaderText, loaderLine], {
         opacity: 0,
         y: -30,
-        duration: 0.4,
+        duration: 0.25,
         ease: 'power2.in'
     })
     .to(loader, {
         yPercent: -100,
-        duration: 0.8,
+        duration: 0.5,
         ease: 'power4.inOut'
     });
 }
